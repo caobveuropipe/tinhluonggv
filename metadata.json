@@ -1,0 +1,6 @@
+{
+  "name": "Bảng Tính Lương Chi Tiết Công Chức",
+  "description": "Ứng dụng tính lương chi tiết chuẩn hóa theo mức lương cơ sở nhà nước mới 2.340.000đ, dễ dàng điều chỉnh hệ số ngạch bậc, các tỷ lệ phụ cấp đặc thù ngành, thâm niên và bảo hiểm xã hội khấu trừ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
